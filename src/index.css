@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+--color-fern: #4f7942;
+--color-pine: #234f1e;
+--color-evergreen: #1b3b1a;
+--color-beige: #fdf6ec;
+}
+
+.bg-fern { background-color: var(--color-fern); }
+.text-pine { color: var(--color-pine); }
+.text-evergreen { color: var(--color-evergreen); }
+.bg-beige { background-color: var(--color-beige); }
